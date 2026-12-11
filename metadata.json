@@ -1,0 +1,6 @@
+{
+  "name": "AttritionLens: HR Attrition Story Desk",
+  "description": "Enterprise HR Attrition Analytics and Context-Insight-Action Business Storytelling Desk for Bennett University MBBA 3070L.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
